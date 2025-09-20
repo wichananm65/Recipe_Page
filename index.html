@@ -1,0 +1,156 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="css.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Young+Serif&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <title>Frontend Mentor | Recipe page</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body style="background-color: hsl(30, 54%, 90%);" class="font-[Outfit] font-[400] text-stone-600">
+  <div class="card flex-column mx-50% my-50% bg-white md:m-50 md:p-8 pb-8 rounded-xl">
+    <img class="md:rounded-xl" alt="Menu" src="assets/images/image-omelette.jpeg">
+    <div class="m-8 md:mt-8 md:ml-0">
+      <p class="font-[Young_Serif] text-3xl  text-stone-900">Simple Omelette Recipe</p>
+      <p class="text-[16px] mt-8">An easy and quick dish, perfect for any
+        meal. This classic omelette combines beaten eggs cooked
+        to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+      </p>
+      <div class="mt-8 p-8 bg-rose-50 rounded-xl">
+        <p class="font-[600] text-rose-800 text-lg">Preparation Time</p>
+        <ul class="list-disc ml-8">
+          <li class="text-rose-800">
+            <p class="text-stone-600"><a class="font-[600]">Total</a>: Approximately 10 minutes</p>
+          </li>
+          <li class="text-rose-800">
+            <p class="text-stone-600"><a class="font-[600]">Total</a>: Preparation: 5 minutes</p>
+          </li>
+          <li class="text-rose-800">
+            <p class="text-stone-600"><a class="font-[600]">Total</a>: Cooking: 5 minutes</p>
+          </li>
+        </ul>
+      </div>
+      <div class="mt-8 bg-stone-150 shadow-sm pb-4">
+        <p class="font-[Young_Serif] font-[400] text-amber-800 text-xl">Ingredients</p>
+        <ul class="list-disc ml-8 mt-4">
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4">2-3 large eggs</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4">Salt, to taste</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4">Pepper, to taste</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4">1 tablespoon of butter or oil</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4">Optional fillings: cheese, diced vegetables, cooked meats, herbs</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-4 bg-stone-150 shadow-sm pb-4">
+        <p class="font-[Young_Serif] font-[400] text-amber-800 text-xl">Instructions</p>
+        <ul class="list-decimal ml-8">
+          <li class="text-amber-800 font-">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Beat the eggs</a>: In a bowl, beat the eggs with a
+              pinch of salt and pepper until they are well mixed.
+              You can add a tablespoon of water or milk for a fluffier texture.</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Heat the pan</a>: Place a non-stick frying pan over
+              medium heat and add butter or oil.</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Cook the omelette</a>: Once the butter is melted and
+              bubbling, pour in the eggs. Tilt the pan to ensure
+              the eggs evenly coat the surface.</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Add fillings (optional)</a>: When the eggs begin to set
+              at the edges but are still slightly runny in the
+              middle, sprinkle your chosen fillings over one half of the omelette.</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Fold and serve</a>: As the omelette continues to cook,
+              carefully lift one edge and fold it over the
+              fillings. Let it cook for another minute, then slide it onto a plate.</p>
+          </li>
+          <li class="text-amber-800">
+            <p class="text-stone-600 ml-4"><a class="font-[600]">Enjoy</a>: Serve hot, with additional salt and pepper
+              if needed.</p>
+          </li>
+        </ul>
+      </div>
+
+      <p class="font-[Young_Serif] mt-4 font-[400] text-amber-800 text-xl">Neutrition</p>
+      <p class="mt-4 font-[400]">The table below shows nutritional values per serving without the additional fillings.
+      </p>
+
+
+      <table class="table-auto w-1/1 mt-4 font-[400] text-stone-600">
+        <tbody class="text-left">
+          <tr class="border-b">
+            <th class="pl-4 font-[400] pb-4">Calories</th>
+            <th class="pl-4 text-amber-800 font-[600] pb-4">277kcal</th>
+          </tr>
+          <tr class="border-b">
+            <th class="pl-4 font-[400] pb-4 pt-4 ">Carbs</th>
+            <th class="pl-4 text-amber-800 font-[600] pb-4 pt-4 ">0g</th>
+          </tr>
+          <tr class="border-b">
+            <th class="pl-4 font-[400] pb-4 pt-4 ">Protein</th>
+            <th class="pl-4 text-amber-800 font-[600] pb-4 pt-4 ">20g</th>
+          </tr>
+          <tr>
+            <th class="pl-4 font-[400] pt-4 ">Fat</th>
+            <th class="pl-4 text-amber-800 font-[600] pt-4 ">22g</th>
+          </tr>
+        </tbody>
+      </table>
+
+
+    </div>
+
+  </div>
+
+  <!--
+
+  Nutrition
+
+  The table below shows nutritional values per serving without the additional fillings.
+
+  Calories
+  277kcal
+
+  Carbs
+  0g
+
+  Protein
+  20g
+
+  Fat
+  22g
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>-->
+</body>
+
+</html>
